@@ -1,0 +1,10 @@
+﻿Build started at 01:19...
+1>------ Build started: Project: Hospital System HUE.Client, Configuration: Debug Any CPU ------
+1>  Skipping analyzers to speed up the build. You can execute 'Build' or 'Rebuild' command to run analyzers.
+1>  Hospital System HUE.Client -> C:\Users\aashr\source\repos\Hospital System HUE\Hospital System HUE\Hospital System HUE.Client\bin\Debug\net10.0\Hospital_System_HUE.Client.dll
+1>  Hospital System HUE.Client (Blazor output) -> C:\Users\aashr\source\repos\Hospital System HUE\Hospital System HUE\Hospital System HUE.Client\bin\Debug\net10.0\wwwroot
+2>------ Build started: Project: Hospital System HUE, Configuration: Debug Any CPU ------
+2>  Skipping analyzers to speed up the build. You can execute 'Build' or 'Rebuild' command to run analyzers.
+2>  Hospital System HUE -> C:\Users\aashr\source\repos\Hospital System HUE\Hospital System HUE\Hospital System HUE\bin\Debug\net10.0\Hospital_System_HUE.dll
+========== Build: 2 succeeded, 0 failed, 0 up-to-date, 0 skipped ==========
+========== Build completed at 01:19 and took 03.391 seconds ==========
